@@ -1,0 +1,125 @@
+//
+
+import { Circle, Server, ShoppingCart, Gift } from "react-feather";
+
+export default [
+  {
+    id: "vendorManagement",
+    title: "Vendor Management",
+    icon: <Server size={20} />,
+    navLink: "/vendor/list",
+    action: "read",
+    resource: "vendor-management",
+  },
+  {
+    id: "masterManagement",
+    title: "Master Management",
+    icon: <Server size={20} />,
+    children: [
+      {
+        id: "tax",
+        title: "Tax",
+        icon: <Circle size={12} />,
+        navLink: "/master/tax/",
+        action: "read",
+        resource: "tax",
+      },
+      {
+        id: "measurement",
+        title: "Measurement",
+        icon: <Circle size={12} />,
+        navLink: "/master/measurement/",
+        action: "read",
+        resource: "measurement",
+      },
+      {
+        id: "category",
+        title: "Product Category",
+        icon: <Circle size={12} />,
+        navLink: "/master/department/",
+        action: "read",
+        resource: "department",
+      },
+      {
+        id: "subcategory",
+        title: "Sub Category",
+        icon: <Circle size={12} />,
+        navLink: "/master/subcategory/",
+        action: "read",
+        resource: "subcategory",
+      },
+      /* {     id: "packaging",     title: "Packaging",     icon: <Circle size={12} />,     navLink: "/master/packaging",   }, */
+    ],
+  },
+  {
+    id: "usermanagement",
+    title: "User Management",
+    icon: <Server size={20} />,
+    navLink: "/admin/user",
+    action: "read",
+    resource: "user-management",
+  },
+  {
+    id: "product-list",
+    title: "Product Management",
+    icon: <ShoppingCart size={20} />,
+    navLink: "/product/list",
+    action: "read",
+    resource: "product-management",
+  },
+  {
+    id: "inventoryManagement",
+    title: "Inventory Management",
+    icon: <Server size={20} />,
+    navLink: "/inventory/",
+    action: "read",
+    resource: "inventory-management",
+  },
+  {
+    id: "salesSummary",
+    title: "Reports Summary",
+    icon: <Server size={20} />,
+    children: [
+      {
+        id: "sale",
+        title: "Sale",
+        icon: <Circle size={12} />,
+        navLink: "/sales/salesummary",
+        action: "read",
+        resource: "sale",
+      },
+      {
+        id: "productsale",
+        title: "Stock Expiry",
+        icon: <Circle size={12} />,
+        navLink: "/sales/productsummary",
+        action: "read",
+        resource: "productsale",
+      },
+      {
+        id: "stocksale",
+        title: "Stock Availability",
+        icon: <Circle size={12} />,
+        navLink: "/sales/stocksummary",
+        action: "read",
+        resource: "stocksale",
+      },
+    ],
+  },
+  {
+    id:"SchemeManagement",
+    title: "Scheme Management",
+    icon: <Gift size={20} />,
+    navLink: "/scheme/",
+    action: "read",
+    resource: "scheme-management",
+  },
+  {
+    id:"ComboManagement",
+    title: "Combo Management",
+    icon: <Gift size={20} />,
+    navLink: "/combo/",
+    action: "read",
+    resource: "combo-management",
+  },
+];

@@ -1,0 +1,147 @@
+.cash-memo-container {
+  width: 50%;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #000;
+  
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.header p {
+  margin: 4px 0;
+  font-size: 1rem;
+}
+
+.cash-memo-section h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.memo-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.memo-detail {
+  width: 45%;
+}
+
+.memo-detail label {
+  display: block;
+  font-weight: bold;
+}
+
+.memo-detail input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.itemized-list h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.itemized-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.itemized-list table th,
+.itemized-list table td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.itemized-list input {
+  width: 90%;
+  padding: 4px;
+  margin-top: 4px;
+  font-size: 1rem;
+  /* border: 1px solid lightgray; */
+  border: none;
+  border-radius: 5px;
+}
+
+.total-section .total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.payment-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.payment-detail {
+  width: 45%;
+}
+
+.payment-detail label {
+  display: block;
+  font-weight: bold;
+}
+
+.payment-detail input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.total-paid-section .total-paid {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: right;
+  margin-bottom: 15px;
+}
+.thank {
+  text-align: center;
+  font-size: 1.2rem;
+}
+.thank-you {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.print-button {
+  text-align: center;
+}
+
+.print-button button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.print-button button:hover {
+  background-color: #218838;
+}
